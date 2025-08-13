@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NPNC Devgad</title>
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="navbar.css">
+
+  
+  </head>
+
+  <body>
+    <div class="tt">
+      <h4>SUNITA SHANTARAM EDUCATION TRUST</h4>
+    </div>
+
+    <div class="top">
+      <nav>
+        <div class="logo_cont">
+          <img src="./Assets/images/LOGO MY.png" alt="Logo" />
+        </div>
+
+        <!-- NAV LINKS -->
+        <ul class="nav_links" id="navLinks">
+          <div class="sidebar_logo">
+            <i class="fa-solid fa-xmark" id="closeBtn"></i>
+          </div>
+          <img
+            class="sidebar_logo_img"
+            src="./Assets/images/LOGO MY.png"
+            alt="Logo"
+          />
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Courses</a></li>
+          <li><a href="#">Placements</a></li>
+          <li><a href="#">Admission</a></li>
+          <li><a href="#">Announcements</a></li>
+          <li><a href="#">Gallery</a></li>
+          <button class="nav_contact" >Contact Us</button>
+
+         
+        </ul>
+         
+
+        <!-- Hamburger icon -->
+        <div class="nav_icons" id="navToggle">
+          <i class="fa-solid fa-bars"></i>
+          <i class="fa-solid fa-xmark"></i>
+        </div>
+      </nav>
+
+      <div class="nav_overlay" id="navOverlay"></div>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+      const overlay = document.getElementById("navOverlay");
+
+      navToggle.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+        navToggle.classList.toggle("active");
+        overlay.classList.toggle("active");
+      });
+
+      closeBtn.addEventListener("click", () => {
+        navLinks.classList.remove("active");
+        navToggle.classList.remove("active");
+        overlay.classList.remove("active");
+      });
+
+      overlay.addEventListener("click", () => {
+        navLinks.classList.remove("active");
+        navToggle.classList.remove("active");
+        overlay.classList.remove("active");
+      });
+    </script>
+  </body>
+</html>
